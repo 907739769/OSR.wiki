@@ -1,4 +1,4 @@
-# 项目名称
+# OpenList-strm-RuoYi
 
 欢迎使用OSR！本 Wiki 包含安装说明、功能介绍、使用指南等内容。
 
