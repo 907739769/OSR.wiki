@@ -42,4 +42,4 @@
 ## 相关链接
 
 - [GitHub 仓库](https://github.com/907739769/OSR)
-- [博客教程](https://blog.jackding.cn/archives/quan-zi-dong-hua-guan-ying-ping-tai-wang-pan-ban)
+- [博客教程](https://blog.jackding.cn/archives/osr-shang-shou-zhi-nan-yong-yi-tao-xi-tong-ba-pt-xia-zai-wang-pan-tong-bu-strm-sheng-cheng-he-gua-xue-chong-ming-ming-chuan-qi-lai)
